@@ -1,5 +1,5 @@
 ---
-title: "Draft"
+title: "Introducción al uso de la Teledetección para el monitoreo de la calidad del água"
 format: 
   html:
     toc: true
@@ -14,6 +14,25 @@ bibliography: Bibliography.bib
 [@Agustina_Sismande] : Análisis de la concentración de clorofila a en los embalses del Río Negro.  
 [@batina_review_2023 ] : Introduces novel algorithms on optically active Water Quality Parameters using remote sensing. Mentions ML/AI on analysing eight Water Quality Parameters  in lake water ( [$Chl_{a}$](#ref-chla), [SDD](#ref-cdd), [CDOM](#ref-cdom), [TUR](#ref-tur), [EC](#ref-ec), [SS](#ref-ss), [TSM](#ref-tsm), [WT](#ref-temp) ) and also proposes combining hydrodynamic model with RS methods.  
 
+## Importance (Justification) 
+
+**Redactar al respecto de la importancia de los reservorios**
+El acceso al água es un factor fundamental para el mantenimiento de la vida y al desarrollo sostenible. Los Objetivos de Desarrollo Sostenible, pactuado por las Naciones Unidas, establece  como sexto objetivo "garantizar el acceso al agua y al saneamiento para todos, así como su gestión sostenible". De este objetivo se propone, entre otras metas:
+6.3 - "Para 2030, mejorar la calidad del agua mediante la reducción de la contaminación, la eliminación de los vertidos y la minimización de la liberación de sustancias y materiales químicos peligrosos, reducir a la mitad la proporción de aguas residuales sin tratar y aumentar considerablemente el reciclaje y la reutilización segura a nivel mundial."
+6.4- "Para 2030, aumentar considerablemente la eficiencia en el uso del agua en todos los sectores y garantizar la captación y el suministro sostenibles de agua dulce para hacer frente a la escasez de agua y reducir considerablemente el número de personas que la sufren."
+6.6- "Para 2020, proteger y restaurar los ecosistemas relacionados con el agua, como las montañas, los bosques, los humedales, los ríos, los acuíferos y los lagos"
+
+En este sentido, el proceso de monitoreo de calidad del área, definido como un proceso de determinación de las características químicas, físicas y biológicas de los cuerpos de água con el objetivo de identificar potenciales fuentes de contaminación y degradación de la calidad del água [@gholizadeh_comprehensive_2016,  @batina_review_2023]. Por ende, el monitoreo del água es un proceso fundamental para alcanzar al objetivo 6 y las metas establecidas de desarrollo sostenible relacionadas a la calidad y disponibilidad de água.
+
+Una de las metodologías posibles en el monitoreo de calidad del água es a partirde de la medición realizadas a partir de muestros *in-situ*, con su subsecuente análisis en laboratório. Dicho abordaje, también conocido como muestreos puntuales (*point sampling*, en inglés)  [@gholizadeh_comprehensive_2016], son costosos por involucrar recursos humanos para la realización del campo, instrumentos tecnológicos para la medición de las componentes *in-situ* y/o, equipos para el análisis de las muestras en laboratório. Como es de se imaginar, este abordaje también demanda tiempo para su realización y obtención de resultados. Aunque sean abordajes de medición preciso, algunos autores presentan algunas debilidades como, el hecho de que la medición realizada es limitada al punto del muestreo, no representando la realidad de todo el cuerpo hídrico a ser monitoreado, el tiempo entre el muestreo y la obtención de los resultados dificulta la toma de decisión en situaciones de emergencia, cuando es importante reaccionar rápido, así como, en situaciones en la cuales el objeto de monitoreo es amplio o tiene escala regional. En resumen, el monitoreo a partir de muestreos *in-situ* presentan limitación en términos de representatividad en el tiempo y espacio  [@gholizadeh_comprehensive_2016, @batina_review_2023.].
+
+De los problemas relacionados al água, la eutrofizacioń es uno de los problemas más severos para cuerpos de água continentales [@batina_review_2023], de los cuales los lagos poco profundos son el tipo de recursos hídricos más sensibles a la eutrofización y otros problemas relacionados a la calidad de água, ya que son más propensos a recibir y acumular los aportes de nutrientes provenidos de las producciones agrícolas.
+
+# Propiedades del água - eutrofización
+> nutrient availability (F y P).: > Algae activity and Algae bloom .: > decomposition > oxygen consumption.
+
+The increase of chlorophyll and algal biomass are symptomatic signs of eutrophication, included in the *Normative Definitions of Ecological Status Classes* [@soria-perpinya_validation_2021] 
+Chlorophyll a is a proxy of phytoplankton biomass (term referring to all aquatic environmental vegetation organisms), which includes cyanobacteria: photosynthetic organism responsible for toxins that affects water consumption. Phycocianin is the blue-green pigment (PC) responsible for photosynthesis, which absorbs at 620 nm (It is said that S3 can be measured while in S2, no [@soria-perpinya_validation_2021]. 
 
 # scratchs
 
@@ -27,20 +46,10 @@ the Secci Disk Depth (SDD) can relate to the eutrophic zone (the layer  of water
 
 To achieve the full potential, @gholizadeh_comprehensive_2016 suggest that an open and effective dialogue should be build between scientists, policy makers, environmental managers and stakeholders.
 
-## Importance (Justification) 
-
-Water quality monitoring is the process of determining the chemical, physical, and biological characteristics of water bodies and identifying the possible contamination source that degrade the water quality. [@gholizadeh_comprehensive_2016]
-
-Water monitoring is required for sustainable urban water supply. The level of treatment required for human and animal consumption, agriculture, and industry necessitates an understanding of quality of water sources. [@gholizadeh_comprehensive_2016]
-
-In-situ measurement of physical, chemical and biological Water Quality Parameters is costly, time consuming and labor intensive despite of having high accuracy. Thus it is not feasible for regional and simultaneous measurement at regional scale. Also, point sampling, as it is also known,  are not able to identify the spatial nor temporal variation of measured parameters. [@gholizadeh_comprehensive_2016]
-
 
 ## Land use/land cover
 
-
 [@Agustina_Sismande]: Land use -> main trigger in contamination source. Agriculture's fertilizers runoff are the main nutrient source that contributes tot the eutrophication. While high Phosphorus and Nitrogen concentration promotes the eutrophication, the low water interchange rate also affects.
-
 
 
 ### Lakes and reservoirs
@@ -51,9 +60,6 @@ Improving lake management techniques requires greater knowledge of the dynamic i
 Reservoirs alongside with lakes are often studied due to their comparable Water Quality complexity. [@batina_review_2023]
 
 ## Water Quality Assessment
-According to  @batina_review_2023, water quality encompasses the physical, chemical, and biological attributes of water to satisfy diverse water applications such as drinking, irrigation/ recreational,...
-
-Water quality has been assessed by in-situ sampling methods. Although it is an accurate approach it is unable to to readily determine spatial or temporal variability in Water Quality because sampling points are not appropriately distributed. @batina_review_2023.
 
 *More & Gordon (apud. @gholizadeh_comprehensive_2016)* distinguished three different approaches for estimating concentration of Water Quality Parameters, while @batina_review_2023 suggest five:
  
@@ -76,26 +82,12 @@ Water quality has been assessed by in-situ sampling methods. Although it is an a
  
  Usually, a Water Quality model is created for a specific water body, serving as indicator of Water pollution.
 
-
-### Traditional Water Quality Parameters Assessment
-
-Traditional method for retrieving Water Quality is by in-situ measurement.
-
  
 ### Classification {#sec-water_class}
 
 According to @gholizadeh_comprehensive_2016:
 **Case 1:** Waters whose optical properties are determined primarily by phytoplankton and related colored dissolved organic matter [CDOM](#cdom) and detritus degradation products;
 **Case 2:** Waters whose optical properties are significantly influenced by other constituents such as mineral particles, [CDOM](#cdom), or micro bubbles, whose concentrations do not co-variate with phytoplankton concentrations.
-
-
-### Eutrophication  
-Eutrophication is a severe problem for inland waters. Shallow lakes are the most common lake type  in the world, according to @batina_review_2023. They are sensitive to eutrophication, have higher risk of water quality issues, and are more. receptive to acquiring huge amounts of nutrients due to strong water-sediment interaction, sedimentation, export and sedimentary exchanges.
-
-> nutrient availability (F y P).: > Algae activity and Algae bloom .: > decomposition > oxygen consumption.
-
-The increase of chlorophyll and algal biomass are symptomatic signs of eutrophication, included in the *Normative Definitions of Ecological Status Classes* [@soria-perpinya_validation_2021] 
-Chlorophyll a is a proxy of phytoplankton biomass (term referring to all aquatic environmental vegetation organisms), which includes cyanobacteria: photosynthetic organism responsible for toxins that affects water consumption. Phycocianin is the blue-green pigment (PC) responsible for photosynthesis, which absorbs at 620 nm (It is said that S3 can be measured while in S2, no [@soria-perpinya_validation_2021]. 
 
 
 ### Remote Sensing  
